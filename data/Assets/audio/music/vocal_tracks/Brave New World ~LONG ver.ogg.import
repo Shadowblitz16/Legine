@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/Brave New World ~LONG ver.ogg-c2230c758272d2552e3a3f76165a0870.oggstr"
+
+[deps]
+
+source_file="res://data/Assets/audio/music/vocal_tracks/Brave New World ~LONG ver.ogg"
+dest_files=[ "res://.import/Brave New World ~LONG ver.ogg-c2230c758272d2552e3a3f76165a0870.oggstr" ]
+
+[params]
+
+loop=false
+loop_offset=0

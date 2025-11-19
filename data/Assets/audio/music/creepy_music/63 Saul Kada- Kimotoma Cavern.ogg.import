@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/63 Saul Kada- Kimotoma Cavern.ogg-8013ec7510067de32145248015bd60e6.oggstr"
+
+[deps]
+
+source_file="res://data/Assets/audio/music/creepy_music/63 Saul Kada- Kimotoma Cavern.ogg"
+dest_files=[ "res://.import/63 Saul Kada- Kimotoma Cavern.ogg-8013ec7510067de32145248015bd60e6.oggstr" ]
+
+[params]
+
+loop=false
+loop_offset=0

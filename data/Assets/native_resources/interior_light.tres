@@ -1,0 +1,19 @@
+[gd_resource type="SpatialMaterial" load_steps=2 format=2]
+
+[sub_resource type="ImageTexture" id=2]
+flags = 3
+storage = 2
+flags = 3
+size = Vector2( 2048, 1024 )
+
+[resource]
+resource_name = "ST08"
+flags_transparent = true
+flags_unshaded = true
+params_use_alpha_scissor = true
+params_alpha_scissor_threshold = 0.01
+albedo_color = Color( 0.8, 0.8, 0.8, 1 )
+albedo_texture = SubResource( 2 )
+distance_fade_mode = 1
+distance_fade_min_distance = 256.0
+distance_fade_max_distance = 96.0

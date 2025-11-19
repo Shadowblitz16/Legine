@@ -1,0 +1,23 @@
+[remap]
+
+importer="wav"
+type="AudioStreamSample"
+path="res://.import/here_we_go.wav-a7c5da0bdd0e0bc29df4f63a0c63c9d6.sample"
+
+[deps]
+
+source_file="res://data/Assets/audio/sfx/menu/here_we_go.wav"
+dest_files=[ "res://.import/here_we_go.wav-a7c5da0bdd0e0bc29df4f63a0c63c9d6.sample" ]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=0

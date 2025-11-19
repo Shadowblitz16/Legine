@@ -1,0 +1,151 @@
+[gd_resource type="Resource" load_steps=2 format=2]
+
+[ext_resource path="res://addons/dialogue_manager/dialogue_resource.gd" type="Script" id=1]
+
+[resource]
+script = ExtResource( 1 )
+resource_version = 20
+syntax_version = 2
+raw_text = "~ My_dads_new_boat
+
+if crazy_boat_girl == true
+	Boat Girl : Sorry, my dad gets pretty crazy on those turns.
+	=> END
+
+
+
+
+
+Boat Girl: Hey, are you here to see my dad's new boat as well?
+
+: ...
+- Yes
+	Boat Girl: I thought so, everyone on the island has wanted to try it out.
+	Boat Girl: If you stick around you can get a ride too!
+- No
+	Boat Girl : Really? a lot of people have wanted to try it out.
+	Boat Girl : Well if you change your mind just hop on next time we dock.
+
+
+
+
+"
+errors = [  ]
+titles = {
+"My_dads_new_boat": "2"
+}
+lines = {
+"0": {
+"next_id": "2",
+"text": "My_dads_new_boat",
+"type": "title"
+},
+"10": {
+"character": "Boat Girl",
+"character_replacements": [  ],
+"next_id": "12",
+"replacements": [  ],
+"text": "Hey, are you here to see my dad's new boat as well?",
+"translation_key": "Hey, are you here to see my dad's new boat as well?",
+"type": "dialogue"
+},
+"12": {
+"character": "",
+"character_replacements": [  ],
+"next_id": "13",
+"replacements": [  ],
+"text": "...",
+"translation_key": "...",
+"type": "dialogue"
+},
+"13": {
+"next_id": "14",
+"next_id_after": "end!",
+"replacements": [  ],
+"responses": PoolStringArray( "13", "16" ),
+"text": "Yes",
+"translation_key": "Yes",
+"type": "response"
+},
+"14": {
+"character": "Boat Girl",
+"character_replacements": [  ],
+"next_id": "15",
+"parent_id": "13",
+"replacements": [  ],
+"text": "I thought so, everyone on the island has wanted to try it out.",
+"translation_key": "I thought so, everyone on the island has wanted to try it out.",
+"type": "dialogue"
+},
+"15": {
+"character": "Boat Girl",
+"character_replacements": [  ],
+"next_id": "end!",
+"parent_id": "13",
+"replacements": [  ],
+"text": "If you stick around you can get a ride too!",
+"translation_key": "If you stick around you can get a ride too!",
+"type": "dialogue"
+},
+"16": {
+"next_id": "17",
+"next_id_after": "end!",
+"replacements": [  ],
+"text": "No",
+"translation_key": "No",
+"type": "response"
+},
+"17": {
+"character": "Boat Girl ",
+"character_replacements": [  ],
+"next_id": "18",
+"parent_id": "16",
+"replacements": [  ],
+"text": "Really? a lot of people have wanted to try it out.",
+"translation_key": "Really? a lot of people have wanted to try it out.",
+"type": "dialogue"
+},
+"18": {
+"character": "Boat Girl ",
+"character_replacements": [  ],
+"next_id": "end!",
+"parent_id": "16",
+"replacements": [  ],
+"text": "Well if you change your mind just hop on next time we dock.",
+"translation_key": "Well if you change your mind just hop on next time we dock.",
+"type": "dialogue"
+},
+"2": {
+"condition": {
+"expression": [ {
+"type": "variable",
+"value": "crazy_boat_girl"
+}, {
+"type": "comparison",
+"value": "=="
+}, {
+"type": "bool",
+"value": true
+} ]
+},
+"next_conditional_id": "10",
+"next_id": "3",
+"next_id_after": "10",
+"type": "condition"
+},
+"3": {
+"character": "Boat Girl ",
+"character_replacements": [  ],
+"next_id": "4",
+"parent_id": "2",
+"replacements": [  ],
+"text": "Sorry, my dad gets pretty crazy on those turns.",
+"translation_key": "Sorry, my dad gets pretty crazy on those turns.",
+"type": "dialogue"
+},
+"4": {
+"next_id": "end",
+"parent_id": "2",
+"type": "goto"
+}
+}

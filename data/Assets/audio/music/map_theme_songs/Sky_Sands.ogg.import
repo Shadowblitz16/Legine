@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/Sky_Sands.ogg-11fa1b85b0f7809be304e0b82667ffb3.oggstr"
+
+[deps]
+
+source_file="res://data/Assets/audio/music/map_theme_songs/Sky_Sands.ogg"
+dest_files=[ "res://.import/Sky_Sands.ogg-11fa1b85b0f7809be304e0b82667ffb3.oggstr" ]
+
+[params]
+
+loop=false
+loop_offset=0

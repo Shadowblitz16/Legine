@@ -1,0 +1,58 @@
+[gd_scene load_steps=15 format=2]
+
+[ext_resource path="res://data/Assets/models/maps/MML1/City_Hall/ST06__ST0F_-_City_Hall_-_Godot.tscn" type="PackedScene" id=1]
+[ext_resource path="res://data/Assets/models/maps/MML1/Downtown/ST05_-_Downtown_-_Optimized.tscn" type="PackedScene" id=2]
+[ext_resource path="res://data/Assets/models/maps/MML1/Uptown/ST08_0B_0D_1C_-_Uptown__Lake.tscn" type="PackedScene" id=3]
+[ext_resource path="res://data/Assets/models/maps/MML1/Apple Market/ST04_-_Apple_Market_-_Alt.tscn" type="PackedScene" id=4]
+[ext_resource path="res://data/Assets/models/maps/MML1/Cardon Forest/ST03-CardonForest-lite.tscn" type="PackedScene" id=5]
+[ext_resource path="res://data/Assets/models/maps/MML1/Cardon_Sub_gate/ST0C.tscn" type="PackedScene" id=6]
+[ext_resource path="res://data/Assets/models/maps/MML1/Yass Plains/ST10.tscn" type="PackedScene" id=7]
+[ext_resource path="res://data/Assets/models/maps/MML1/Clozer Woods/ST11.tscn" type="PackedScene" id=8]
+[ext_resource path="res://data/Assets/models/maps/MML1/Outside Clozer Sub Gate/ST0A.tscn" type="PackedScene" id=9]
+[ext_resource path="res://data/Assets/models/maps/MML1/Old City/ST19_Old_City.tscn" type="PackedScene" id=10]
+[ext_resource path="res://data/Assets/models/maps/MML1/subruins/ST09_-_Subruins.tscn" type="PackedScene" id=11]
+[ext_resource path="res://data/Assets/models/maps/MML1/The Main Gate/ST12_-_Outside_Main_Gate.tscn" type="PackedScene" id=12]
+[ext_resource path="res://data/system/spawn_node.tscn" type="PackedScene" id=13]
+[ext_resource path="res://data/special_effects/sunlight_baked.tscn" type="PackedScene" id=14]
+
+[node name="free_roam" type="Spatial"]
+
+[node name="ST06" parent="." instance=ExtResource( 1 )]
+
+[node name="ST08" parent="." instance=ExtResource( 3 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1097.13, 0, 774.125 )
+
+[node name="ST04" parent="." instance=ExtResource( 4 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1581.03 )
+
+[node name="ST05" parent="." instance=ExtResource( 2 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 919.283 )
+
+[node name="ST03" parent="." instance=ExtResource( 5 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 98.0574, 0, 2270.14 )
+
+[node name="ST0C" parent="." instance=ExtResource( 6 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 125.535, 0, 3122.32 )
+
+[node name="ST11" parent="." instance=ExtResource( 8 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 644.333, 0, -575.476 )
+
+[node name="ST10" parent="." instance=ExtResource( 7 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 163.771, 0, -1129.18 )
+
+[node name="ST0A" parent="." instance=ExtResource( 9 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -382.071, 0, -539.684 )
+
+[node name="ST19" parent="." instance=ExtResource( 10 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 552.028, 0, 878.357 )
+
+[node name="ST09" parent="." instance=ExtResource( 11 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -318.955, -225.585, 0 )
+
+[node name="ST12" parent="." instance=ExtResource( 12 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 535.421, 0, 1603.96 )
+
+[node name="spawn_node" parent="." instance=ExtResource( 13 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 83.9849, 2.92644, -29.2266 )
+
+[node name="sunlight_baked" parent="." instance=ExtResource( 14 )]

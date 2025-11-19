@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=2]
+
+[ext_resource path="res://data/system/lighting.tscn" type="PackedScene" id=1]
+[ext_resource path="res://data/code/Base_Gameplay/Base_Player/Camera_Angle.gd" type="Script" id=2]
+[ext_resource path="res://data/code/Base_Gameplay/Base_Player/ENV_Camera.gd" type="Script" id=3]
+
+[node name="SpringArm" type="SpringArm"]
+transform = Transform( 0.625, 0, 0, 0, 0.625, 0, 0, 0, 0.625, 0, 0, 0 )
+collision_mask = 2097152
+margin = 0.1
+script = ExtResource( 2 )
+
+[node name="Camera" type="Camera" parent="."]
+transform = Transform( 1, 0, 0, 0, 0.984808, -0.173648, 0, 0.173648, 0.984808, 0, 0, 2.845 )
+fov = 45.0
+near = 0.01
+far = 1512.0
+script = ExtResource( 3 )
+
+[node name="lighting" parent="Camera" instance=ExtResource( 1 )]

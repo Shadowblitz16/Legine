@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/no_hope_loop.ogg-7247c2b8559586bb6531db45c451bab5.oggstr"
+
+[deps]
+
+source_file="res://data/Assets/audio/music/doomsday_music/no_hope_loop.ogg"
+dest_files=[ "res://.import/no_hope_loop.ogg-7247c2b8559586bb6531db45c451bab5.oggstr" ]
+
+[params]
+
+loop=false
+loop_offset=22.29

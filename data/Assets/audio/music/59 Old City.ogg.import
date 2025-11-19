@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/59 Old City.ogg-dc81f1e007e0ba26fa13ec9665f57f66.oggstr"
+
+[deps]
+
+source_file="res://data/Assets/audio/music/59 Old City.ogg"
+dest_files=[ "res://.import/59 Old City.ogg-dc81f1e007e0ba26fa13ec9665f57f66.oggstr" ]
+
+[params]
+
+loop=false
+loop_offset=0

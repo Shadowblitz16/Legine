@@ -1,0 +1,81 @@
+[gd_scene load_steps=7 format=2]
+
+[ext_resource path="res://data/code/unsorted_code/lake_boss.gd" type="Script" id=1]
+[ext_resource path="res://data/Assets/models/entities/explosions/sfx-explosion1.wav" type="AudioStream" id=2]
+[ext_resource path="res://data/Assets/MML1/bosses/lake_boss_retry.tscn" type="PackedScene" id=3]
+
+[sub_resource type="CapsuleShape" id=14]
+radius = 1.73036
+height = 3.55151
+
+[sub_resource type="BoxShape" id=15]
+extents = Vector3( 16, 12, 32 )
+
+[sub_resource type="SphereShape" id=16]
+radius = 0.75
+
+[node name="lake_boss" type="KinematicBody"]
+collision_layer = 512
+input_ray_pickable = false
+script = ExtResource( 1 )
+default_team = 5
+
+[node name="model" parent="." instance=ExtResource( 3 )]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 0, 0 )
+
+[node name="CollisionShape" type="CollisionShape" parent="."]
+transform = Transform( 1, 0, 0, 0, -1.62921e-07, -1, 0, 1, -1.62921e-07, 0, 3.56666, 0 )
+shape = SubResource( 14 )
+
+[node name="sight_check" type="Area" parent="."]
+transform = Transform( -1, 0, -3.25841e-07, 0, 1, 0, 3.25841e-07, 0, -1, 0, 0, 0 )
+collision_layer = 0
+collision_mask = 134217728
+monitorable = false
+
+[node name="CollisionShape" type="CollisionShape" parent="sight_check"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.522141, 2.68184, 35.1236 )
+shape = SubResource( 15 )
+
+[node name="wall_check" type="RayCast" parent="."]
+transform = Transform( -0.987688, 0, -0.156435, 0, 1, 0, 0.156435, 0, -0.987688, 0, 4.12729, -0.0482438 )
+enabled = true
+cast_to = Vector3( 0, 0, 2 )
+collision_mask = 262144
+
+[node name="destruction_check" type="RayCast" parent="."]
+transform = Transform( -0.987688, 0, -0.156435, 0, 1, 0, 0.156435, 0, -0.987688, -0.950199, 1.9461, 0 )
+enabled = true
+cast_to = Vector3( 0, 0, 4 )
+collision_mask = 2147745792
+
+[node name="destruction_check2" type="RayCast" parent="."]
+transform = Transform( -0.987688, 0, -0.156435, 0, 1, 0, 0.156435, 0, -0.987688, 1.15498, 1.9461, 0 )
+enabled = true
+cast_to = Vector3( 0, 0, 4 )
+collision_mask = 2147745792
+
+[node name="SFX" type="Spatial" parent="."]
+
+[node name="jump_attack_sfx" type="AudioStreamPlayer3D" parent="SFX"]
+stream = ExtResource( 2 )
+unit_db = 80.0
+max_db = 0.0
+max_distance = 50.0
+
+[node name="damage_check" type="Area" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.80189, -0.0285242 )
+collision_layer = 0
+collision_mask = 64
+monitorable = false
+
+[node name="CollisionShape" type="CollisionShape" parent="damage_check"]
+transform = Transform( 0.7, 0, 0, 0, 1, 0, 0, 0, 0.7, 0, 0.462251, 0 )
+shape = SubResource( 16 )
+
+[connection signal="body_entered" from="sight_check" to="." method="_on_sight_check_body_entered"]
+[connection signal="body_exited" from="sight_check" to="." method="_on_sight_check_body_exited"]
+[connection signal="area_entered" from="damage_check" to="." method="_on_damage_check_area_entered"]
+[connection signal="area_exited" from="damage_check" to="." method="_on_damage_check_area_exited"]
+
+[editable path="model"]

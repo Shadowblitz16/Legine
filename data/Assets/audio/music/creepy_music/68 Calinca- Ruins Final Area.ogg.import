@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/68 Calinca- Ruins Final Area.ogg-d3caa729151dff031ab381f34c8e4682.oggstr"
+
+[deps]
+
+source_file="res://data/Assets/audio/music/creepy_music/68 Calinca- Ruins Final Area.ogg"
+dest_files=[ "res://.import/68 Calinca- Ruins Final Area.ogg-d3caa729151dff031ab381f34c8e4682.oggstr" ]
+
+[params]
+
+loop=false
+loop_offset=0

@@ -1,0 +1,392 @@
+[gd_scene load_steps=86 format=2]
+
+[sub_resource type="AnimationNodeAnimation" id=130]
+animation = "anim_033"
+
+[sub_resource type="AnimationNodeAnimation" id=131]
+animation = "anim_032"
+
+[sub_resource type="AnimationNodeAnimation" id=7]
+animation = "anim_030"
+
+[sub_resource type="AnimationNodeAnimation" id=8]
+animation = "anim_035"
+
+[sub_resource type="AnimationNodeAnimation" id=54]
+animation = "anim_016"
+
+[sub_resource type="AnimationNodeAnimation" id=55]
+animation = "anim_013"
+
+[sub_resource type="AnimationNodeAnimation" id=136]
+animation = "anim_026"
+
+[sub_resource type="AnimationNodeAnimation" id=64]
+animation = "anim_015"
+
+[sub_resource type="AnimationNodeAnimation" id=9]
+animation = "anim_029"
+
+[sub_resource type="AnimationNodeAnimation" id=60]
+animation = "anim_018"
+
+[sub_resource type="AnimationNodeAnimation" id=61]
+animation = "anim_017"
+
+[sub_resource type="AnimationNodeAnimation" id=72]
+animation = "anim_016"
+
+[sub_resource type="AnimationNodeAnimation" id=10]
+animation = "anim_034"
+
+[sub_resource type="AnimationNodeAnimation" id=11]
+animation = "anim_032"
+
+[sub_resource type="AnimationNodeAnimation" id=12]
+animation = "anim_037"
+
+[sub_resource type="AnimationNodeAnimation" id=13]
+animation = "anim_033"
+
+[sub_resource type="AnimationNodeAnimation" id=146]
+animation = "anim_000"
+
+[sub_resource type="AnimationNodeAnimation" id=51]
+animation = "anim_000"
+
+[sub_resource type="AnimationNodeAnimation" id=56]
+animation = "anim_014"
+
+[sub_resource type="AnimationNodeAnimation" id=15]
+animation = "anim_031"
+
+[sub_resource type="AnimationNodeAnimation" id=137]
+animation = "anim_027"
+
+[sub_resource type="AnimationNodeAnimation" id=143]
+animation = "anim_027"
+
+[sub_resource type="AnimationNodeAnimation" id=138]
+animation = "anim_028"
+
+[sub_resource type="AnimationNodeAnimation" id=47]
+animation = "anim_001"
+
+[sub_resource type="AnimationNodeAnimation" id=68]
+animation = "anim_016"
+
+[sub_resource type="AnimationNodeAnimation" id=14]
+animation = "anim_000"
+
+[sub_resource type="AnimationNodeAnimation" id=120]
+animation = "anim_000"
+
+[sub_resource type="AnimationNodeAnimation" id=16]
+animation = "anim_001"
+
+[sub_resource type="AnimationNodeAnimation" id=17]
+animation = "anim_002"
+
+[sub_resource type="AnimationNodeAnimation" id=76]
+animation = "anim_061"
+
+[sub_resource type="AnimationNodeAnimation" id=83]
+animation = "anim_061"
+
+[sub_resource type="AnimationNodeAnimation" id=113]
+animation = "anim_000"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=84]
+switch_mode = 2
+advance_condition = "idle"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=85]
+advance_condition = "idle"
+xfade_time = 0.1
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=86]
+switch_mode = 2
+advance_condition = "running"
+xfade_time = 0.1
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=87]
+switch_mode = 2
+advance_condition = "running"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=88]
+advance_condition = "running"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=89]
+advance_condition = "hit"
+xfade_time = 0.02
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=90]
+advance_condition = "back_hit"
+xfade_time = 0.02
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=91]
+switch_mode = 2
+advance_condition = "back_hit"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=92]
+switch_mode = 2
+advance_condition = "knockback"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=93]
+switch_mode = 2
+advance_condition = "ground_hit"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=94]
+advance_condition = "head_hit"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=95]
+switch_mode = 2
+advance_condition = "head_hit"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=96]
+switch_mode = 2
+advance_condition = "ground_hit"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=97]
+switch_mode = 2
+advance_condition = "recover"
+xfade_time = 0.1
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=98]
+switch_mode = 2
+advance_condition = "recover"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=99]
+switch_mode = 2
+advance_condition = "idle"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=100]
+switch_mode = 2
+advance_condition = "recover"
+xfade_time = 0.25
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=101]
+advance_condition = "idle"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=102]
+switch_mode = 2
+advance_condition = "fw_jumping"
+xfade_time = 0.1
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=103]
+switch_mode = 2
+advance_condition = "fw_jumping"
+xfade_time = 0.1
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=104]
+advance_condition = "on_floor"
+xfade_time = 0.5
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=105]
+advance_condition = "running"
+xfade_time = 0.02
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=106]
+advance_condition = "fw_jumping"
+xfade_time = 0.1
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=107]
+advance_condition = "jumping"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=108]
+switch_mode = 2
+advance_condition = "jumping"
+xfade_time = 0.02
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=109]
+switch_mode = 2
+advance_condition = "jumping"
+xfade_time = 0.01
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=110]
+advance_condition = "on_floor"
+xfade_time = 0.25
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=112]
+advance_condition = "shooting"
+xfade_time = 0.1
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=114]
+advance_condition = "idle"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=115]
+advance_condition = "start"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=116]
+switch_mode = 2
+advance_condition = "idle"
+xfade_time = 0.25
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=117]
+switch_mode = 2
+auto_advance = true
+advance_condition = "idle"
+xfade_time = 0.01
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=118]
+advance_condition = "idle"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=119]
+switch_mode = 2
+advance_condition = "running"
+xfade_time = 1.0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=121]
+switch_mode = 2
+advance_condition = "idle"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=122]
+advance_condition = "idle"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=123]
+switch_mode = 2
+advance_condition = "idle"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=124]
+advance_condition = "running"
+xfade_time = 0.1
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=125]
+switch_mode = 2
+advance_condition = "running"
+xfade_time = 0.1
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=128]
+advance_condition = "idle"
+xfade_time = 0.25
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=129]
+switch_mode = 2
+advance_condition = "running"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=132]
+switch_mode = 2
+advance_condition = "shooting"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=133]
+switch_mode = 2
+advance_condition = "idle"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=134]
+advance_condition = "running"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=135]
+switch_mode = 2
+advance_condition = "idle"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=126]
+switch_mode = 2
+advance_condition = "idle"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=140]
+switch_mode = 2
+auto_advance = true
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=141]
+switch_mode = 2
+auto_advance = true
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=142]
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=144]
+switch_mode = 2
+auto_advance = true
+
+[sub_resource type="AnimationNodeStateMachineTransition" id=145]
+switch_mode = 2
+auto_advance = true
+
+[sub_resource type="AnimationNodeStateMachine" id=147]
+states/HEAD_KO/node = SubResource( 130 )
+states/HEAD_KO/position = Vector2( -335.451, -270.308 )
+states/KO/node = SubResource( 131 )
+states/KO/position = Vector2( -493.895, -241.011 )
+states/back_hit/node = SubResource( 7 )
+states/back_hit/position = Vector2( 346, -34.7375 )
+states/back_knock/node = SubResource( 8 )
+states/back_knock/position = Vector2( 552.102, -78.7375 )
+states/begin_fw_jump/node = SubResource( 54 )
+states/begin_fw_jump/position = Vector2( -196.451, -34.7375 )
+states/begin_jump/node = SubResource( 55 )
+states/begin_jump/position = Vector2( -425.451, 185.932 )
+states/begin_ledge_grab/node = SubResource( 136 )
+states/begin_ledge_grab/position = Vector2( 310.438, 350.939 )
+states/fall/node = SubResource( 64 )
+states/fall/position = Vector2( -835.451, 168.932 )
+states/front_hit/node = SubResource( 9 )
+states/front_hit/position = Vector2( 278, -182.728 )
+states/fw_fall/node = SubResource( 60 )
+states/fw_fall/position = Vector2( -618.451, -97.068 )
+states/fw_jump/node = SubResource( 61 )
+states/fw_jump/position = Vector2( -425.451, -78.7375 )
+states/fw_recover/node = SubResource( 72 )
+states/fw_recover/position = Vector2( -924.565, -73.0114 )
+states/get_up/node = SubResource( 10 )
+states/get_up/position = Vector2( 1202.56, -182.728 )
+states/ground_hit/node = SubResource( 11 )
+states/ground_hit/position = Vector2( 945, -241.011 )
+states/head_get_up/node = SubResource( 12 )
+states/head_get_up/position = Vector2( 1117.56, 79.932 )
+states/head_hit/node = SubResource( 13 )
+states/head_hit/position = Vector2( 765, -78.7375 )
+states/idle/node = SubResource( 146 )
+states/idle/position = Vector2( 59.4636, 52.353 )
+states/idle_loop/node = SubResource( 51 )
+states/idle_loop/position = Vector2( -60.1859, 205.932 )
+states/jump/node = SubResource( 56 )
+states/jump/position = Vector2( -646.451, 176.989 )
+states/knockback/node = SubResource( 15 )
+states/knockback/position = Vector2( 561, -250.011 )
+states/ledge_grab/node = SubResource( 137 )
+states/ledge_grab/position = Vector2( 588.438, 343.939 )
+states/ledge_loop/node = SubResource( 143 )
+states/ledge_loop/position = Vector2( 576.438, 436.939 )
+states/ledge_pull/node = SubResource( 138 )
+states/ledge_pull/position = Vector2( 864.438, 296.939 )
+states/loop_run/node = SubResource( 47 )
+states/loop_run/position = Vector2( 744.814, 100.932 )
+states/recover/node = SubResource( 68 )
+states/recover/position = Vector2( -1024.56, 79.932 )
+states/reset/node = SubResource( 14 )
+states/reset/position = Vector2( 1588, -78.7375 )
+states/reset_hit/node = SubResource( 120 )
+states/reset_hit/position = Vector2( 59.4636, -232.011 )
+states/run/node = SubResource( 16 )
+states/run/position = Vector2( 481, 159.932 )
+states/run_begin/node = SubResource( 17 )
+states/run_begin/position = Vector2( 229, 215.989 )
+states/shoot/node = SubResource( 76 )
+states/shoot/position = Vector2( -810.451, 27.353 )
+states/shoot_loop/node = SubResource( 83 )
+states/shoot_loop/position = Vector2( -1051.54, -1.647 )
+states/start/node = SubResource( 113 )
+states/start/position = Vector2( -22.9866, -147.308 )
+transitions = [ "idle", "idle_loop", SubResource( 84 ), "idle_loop", "idle", SubResource( 85 ), "run_begin", "run", SubResource( 86 ), "run", "loop_run", SubResource( 87 ), "loop_run", "run", SubResource( 88 ), "idle", "front_hit", SubResource( 89 ), "idle", "back_hit", SubResource( 90 ), "back_hit", "back_knock", SubResource( 91 ), "front_hit", "knockback", SubResource( 92 ), "knockback", "ground_hit", SubResource( 93 ), "knockback", "head_hit", SubResource( 94 ), "back_knock", "head_hit", SubResource( 95 ), "back_knock", "ground_hit", SubResource( 96 ), "head_hit", "head_get_up", SubResource( 97 ), "ground_hit", "get_up", SubResource( 98 ), "head_get_up", "reset", SubResource( 99 ), "get_up", "reset", SubResource( 100 ), "reset", "idle", SubResource( 101 ), "begin_fw_jump", "fw_jump", SubResource( 102 ), "fw_jump", "fw_fall", SubResource( 103 ), "fw_fall", "fw_recover", SubResource( 104 ), "idle", "run_begin", SubResource( 105 ), "idle", "begin_fw_jump", SubResource( 106 ), "idle", "begin_jump", SubResource( 107 ), "begin_jump", "jump", SubResource( 108 ), "jump", "fall", SubResource( 109 ), "fall", "recover", SubResource( 110 ), "shoot", "shoot_loop", SubResource( 112 ), "start", "idle", SubResource( 114 ), "idle", "start", SubResource( 115 ), "fw_recover", "idle", SubResource( 116 ), "recover", "idle", SubResource( 117 ), "run", "idle", SubResource( 118 ), "fw_recover", "run_begin", SubResource( 119 ), "front_hit", "reset_hit", SubResource( 121 ), "reset_hit", "idle", SubResource( 122 ), "back_hit", "reset_hit", SubResource( 123 ), "front_hit", "run_begin", SubResource( 124 ), "back_hit", "run_begin", SubResource( 125 ), "loop_run", "idle", SubResource( 128 ), "recover", "run_begin", SubResource( 129 ), "shoot_loop", "shoot", SubResource( 132 ), "shoot", "idle", SubResource( 133 ), "shoot", "run_begin", SubResource( 134 ), "run_begin", "idle", SubResource( 135 ), "front_hit", "idle", SubResource( 126 ), "begin_ledge_grab", "ledge_grab", SubResource( 140 ), "ledge_pull", "fall", SubResource( 141 ), "ledge_grab", "ledge_pull", SubResource( 142 ), "ledge_grab", "ledge_loop", SubResource( 144 ), "ledge_loop", "ledge_grab", SubResource( 145 ) ]
+start_node = "idle"
+graph_offset = Vector2( -257.85, 30.7053 )
+
+[sub_resource type="AnimationNodeStateMachinePlayback" id=148]
+
+[node name="AnimationTree" type="AnimationTree"]
+tree_root = SubResource( 147 )
+anim_player = NodePath("../AnimationPlayer")
+active = true
+parameters/playback = SubResource( 148 )
+parameters/conditions/back_hit = false
+parameters/conditions/fw_jumping = false
+parameters/conditions/ground_hit = false
+parameters/conditions/head_hit = false
+parameters/conditions/hit = false
+parameters/conditions/idle = false
+parameters/conditions/jumping = false
+parameters/conditions/knockback = false
+parameters/conditions/on_floor = false
+parameters/conditions/recover = false
+parameters/conditions/running = true
+parameters/conditions/shooting = false
+parameters/conditions/start = false

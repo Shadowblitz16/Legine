@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=2]
+
+[ext_resource path="res://data/code/Base_Gameplay/Base_Entities/base_bullet_entity.gd" type="Script" id=1]
+
+[node name="base_bullet_entity" type="Spatial"]
+script = ExtResource( 1 )

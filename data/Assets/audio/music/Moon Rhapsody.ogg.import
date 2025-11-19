@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/Moon Rhapsody.ogg-34038ec5ca0daf1dc296d98bba1a442b.oggstr"
+
+[deps]
+
+source_file="res://data/Assets/audio/music/Moon Rhapsody.ogg"
+dest_files=[ "res://.import/Moon Rhapsody.ogg-34038ec5ca0daf1dc296d98bba1a442b.oggstr" ]
+
+[params]
+
+loop=false
+loop_offset=0

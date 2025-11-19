@@ -1,0 +1,4 @@
+[gd_scene format=2]
+
+[node name="character_theme_song" type="AudioStreamPlayer"]
+volume_db = -4.0

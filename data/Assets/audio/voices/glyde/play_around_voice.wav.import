@@ -1,0 +1,23 @@
+[remap]
+
+importer="wav"
+type="AudioStreamSample"
+path="res://.import/play_around_voice.wav-a98dab9791ca9c96f48e0336dde8399e.sample"
+
+[deps]
+
+source_file="res://data/Assets/audio/voices/glyde/play_around_voice.wav"
+dest_files=[ "res://.import/play_around_voice.wav-a98dab9791ca9c96f48e0336dde8399e.sample" ]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=0

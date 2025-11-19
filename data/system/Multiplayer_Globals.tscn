@@ -1,0 +1,39 @@
+[gd_scene load_steps=6 format=2]
+
+[ext_resource path="res://data/code/Base_Gameplay/global/Multiplayer_Globals.gd" type="Script" id=1]
+[ext_resource path="res://data/font/Lexend Exa/LexendExa-Bold.ttf" type="DynamicFontData" id=2]
+[ext_resource path="res://data/code/gui/has_joined.gd" type="Script" id=3]
+[ext_resource path="res://data/Assets/audio/sfx/51 - MMX - Can't Exit.wav" type="AudioStream" id=4]
+
+[sub_resource type="DynamicFont" id=1]
+outline_size = 1
+outline_color = Color( 0.00784314, 0.490196, 1, 1 )
+font_data = ExtResource( 2 )
+
+[node name="MML1_Globals" type="Spatial"]
+script = ExtResource( 1 )
+
+[node name="enemy_mobs" type="Node" parent="."]
+
+[node name="player_mobs" type="Node" parent="."]
+
+[node name="has_joined" type="Label" parent="."]
+visible = false
+margin_left = 739.0
+margin_top = 1012.0
+margin_right = 1414.0
+margin_bottom = 1095.0
+rect_scale = Vector2( 2, 2 )
+custom_fonts/font = SubResource( 1 )
+text = "Has joined the server!"
+script = ExtResource( 3 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="join_sfx" type="AudioStreamPlayer" parent="."]
+
+[node name="leave_sfx" type="AudioStreamPlayer" parent="."]
+
+[node name="failure_sfx" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 4 )

@@ -1,0 +1,34 @@
+Programming:
+Trege.
+
+Programming Help:
+Uradamus.
+KidsCanCode
+The nice Godot community.
+
+Map/Model Extraction Tools and Model/Map Cleanup:
+Uradamus, Kion.
+
+Model Rigging :
+TwitchRevo, Uradamus, ROSE.
+
+Unofficial Maps:
+Trege, Uradamus.
+
+Custom Texture Work/Texture Editing:
+RockmanHQ.
+
+Particle Help :
+FalconTrace.
+
+Voice Work:
+Dashe.
+
+Special Thanks/Help and Suggestions:
+FalconTrace
+FatmanServerFoodEnthusiast
+JMC
+KidsCanCode
+Uradamus
+RockmanCosmo
+The Megaman Legends Station Community

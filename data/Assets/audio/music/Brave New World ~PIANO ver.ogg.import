@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/Brave New World ~PIANO ver.ogg-b78e0ead1be5dafef1f1cdecb5b7a697.oggstr"
+
+[deps]
+
+source_file="res://data/Assets/audio/music/Brave New World ~PIANO ver.ogg"
+dest_files=[ "res://.import/Brave New World ~PIANO ver.ogg-b78e0ead1be5dafef1f1cdecb5b7a697.oggstr" ]
+
+[params]
+
+loop=false
+loop_offset=0

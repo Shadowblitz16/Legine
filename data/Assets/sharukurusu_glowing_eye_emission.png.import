@@ -1,0 +1,35 @@
+[remap]
+
+importer="texture"
+type="StreamTexture"
+path="res://.import/sharukurusu_glowing_eye_emission.png-4fb321a7e1cb18b908c01e45eff3ef00.stex"
+metadata={
+"vram_texture": false
+}
+
+[deps]
+
+source_file="res://data/Assets/sharukurusu_glowing_eye_emission.png"
+dest_files=[ "res://.import/sharukurusu_glowing_eye_emission.png-4fb321a7e1cb18b908c01e45eff3ef00.stex" ]
+
+[params]
+
+compress/mode=3
+compress/lossy_quality=0.7
+compress/hdr_mode=0
+compress/bptc_ldr=0
+compress/normal_map=0
+flags/repeat=true
+flags/filter=true
+flags/mipmaps=true
+flags/anisotropic=false
+flags/srgb=1
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/HDR_as_SRGB=false
+process/invert_color=false
+process/normal_map_invert_y=false
+stream=false
+size_limit=0
+detect_3d=false
+svg/scale=1.0

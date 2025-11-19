@@ -1,0 +1,42 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://MML1/gui/quit_game.gd" type="Script" id=1]
+[ext_resource path="res://MML1/font/font.tres" type="BitmapFont" id=2]
+
+[node name="quit_game" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_left = -305.081
+margin_top = -148.381
+margin_right = -305.081
+margin_bottom = -148.381
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="quit" type="Label" parent="."]
+margin_left = 657.0
+margin_top = 405.0
+margin_right = 733.0
+margin_bottom = 419.0
+rect_scale = Vector2( 4, 4 )
+custom_fonts/font = ExtResource( 2 )
+text = "Quit Game?"
+__meta__ = {
+"_edit_use_anchors_": false
+}
+
+[node name="yes_no" type="Label" parent="quit"]
+anchor_right = 1.0
+anchor_bottom = 3.137
+margin_left = 27.0
+margin_top = 16.0
+margin_right = -9.0
+margin_bottom = -13.918
+rect_scale = Vector2( 0.75, 0.75 )
+custom_fonts/font = ExtResource( 2 )
+text = "Y/N"
+__meta__ = {
+"_edit_use_anchors_": false
+}

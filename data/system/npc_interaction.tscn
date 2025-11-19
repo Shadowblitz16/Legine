@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://data/code/unsorted_code/npc_interaction.gd" type="Script" id=1]
+
+[sub_resource type="BoxShape" id=1]
+
+[node name="npc_interaction" type="Area"]
+collision_layer = 32768
+collision_mask = 32768
+monitorable = false
+script = ExtResource( 1 )
+
+[node name="CollisionShape" type="CollisionShape" parent="."]
+shape = SubResource( 1 )

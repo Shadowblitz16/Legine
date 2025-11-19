@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/06 The Apple Market.ogg-b98e0b72d84fac536a756cc1678ef4ec.oggstr"
+
+[deps]
+
+source_file="res://data/Assets/audio/music/06 The Apple Market.ogg"
+dest_files=[ "res://.import/06 The Apple Market.ogg-b98e0b72d84fac536a756cc1678ef4ec.oggstr" ]
+
+[params]
+
+loop=false
+loop_offset=0

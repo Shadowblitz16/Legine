@@ -1,0 +1,23 @@
+[remap]
+
+importer="wav"
+type="AudioStreamSample"
+path="res://.import/teisel_sand1_voice.wav-017ad115a1c590c139341535e67eaa0b.sample"
+
+[deps]
+
+source_file="res://data/Assets/audio/voices/teisel/teisel_sand1_voice.wav"
+dest_files=[ "res://.import/teisel_sand1_voice.wav-017ad115a1c590c139341535e67eaa0b.sample" ]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=0

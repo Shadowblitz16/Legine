@@ -1,0 +1,15 @@
+[gd_scene load_steps=4 format=2]
+
+[ext_resource path="res://data/Assets/models/characters/MML1_Models/NPCs/gamer_girl/girl-gamer.glb" type="PackedScene" id=1]
+[ext_resource path="res://data/system/npc_interaction.tscn" type="PackedScene" id=2]
+[ext_resource path="res://data/code/unsorted_code/girl-gamer.gd" type="Script" id=3]
+
+[node name="girl-gamer" instance=ExtResource( 1 )]
+script = ExtResource( 3 )
+
+[node name="npc_interaction" parent="." index="2" instance=ExtResource( 2 )]
+transform = Transform( 1, 0, 0, 0, 0.05, 0, 0, 0, 1, 0, 0.0444843, 0 )
+script = null
+
+[connection signal="body_entered" from="npc_interaction" to="." method="_on_npc_interaction_body_entered"]
+[connection signal="body_exited" from="npc_interaction" to="." method="_on_npc_interaction_body_exited"]

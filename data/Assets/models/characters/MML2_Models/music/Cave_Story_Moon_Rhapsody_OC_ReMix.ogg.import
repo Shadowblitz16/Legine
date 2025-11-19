@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/Cave_Story_Moon_Rhapsody_OC_ReMix.ogg-35a75b7f5d7641ff59241f924fd277bc.oggstr"
+
+[deps]
+
+source_file="res://data/Assets/models/characters/MML2_Models/music/Cave_Story_Moon_Rhapsody_OC_ReMix.ogg"
+dest_files=[ "res://.import/Cave_Story_Moon_Rhapsody_OC_ReMix.ogg-35a75b7f5d7641ff59241f924fd277bc.oggstr" ]
+
+[params]
+
+loop=false
+loop_offset=0

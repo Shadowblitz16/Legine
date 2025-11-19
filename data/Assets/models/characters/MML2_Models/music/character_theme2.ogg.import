@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/character_theme2.ogg-e01329e6f4a97462fc0049d6edaa661d.oggstr"
+
+[deps]
+
+source_file="res://data/Assets/models/characters/MML2_Models/music/character_theme2.ogg"
+dest_files=[ "res://.import/character_theme2.ogg-e01329e6f4a97462fc0049d6edaa661d.oggstr" ]
+
+[params]
+
+loop=false
+loop_offset=0

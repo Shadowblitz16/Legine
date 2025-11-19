@@ -1,0 +1,94 @@
+[gd_resource type="ShaderMaterial" load_steps=10 format=2]
+
+[ext_resource path="res://data/Assets/sky map.png" type="Texture" id=1]
+[ext_resource path="res://data/Assets/sky_night.png" type="Texture" id=2]
+[ext_resource path="res://data/Assets/native_resources/sky3.tres" type="Material" id=3]
+
+[sub_resource type="VisualShaderNodeTexture" id=1]
+texture = ExtResource( 1 )
+texture_type = 1
+
+[sub_resource type="VisualShaderNodeTexture" id=2]
+texture = ExtResource( 2 )
+texture_type = 1
+
+[sub_resource type="VisualShaderNodeVectorScalarMix" id=3]
+output_port_for_preview = 0
+default_input_values = [ 0, Vector3( 0, 0, 0 ), 1, Vector3( 1, 1, 1 ), 2, 0.0 ]
+
+[sub_resource type="VisualShaderNodeScalarUniform" id=4]
+uniform_name = "dusk_weight"
+
+[sub_resource type="VisualShaderNodeColorUniform" id=5]
+output_port_for_preview = 0
+uniform_name = "dusk_alpha"
+
+[sub_resource type="VisualShader" id=6]
+code = "shader_type spatial;
+render_mode specular_schlick_ggx, unshaded;
+
+uniform sampler2D tex_frg_2 : hint_albedo;
+uniform sampler2D tex_frg_3 : hint_albedo;
+uniform float dusk_weight;
+uniform vec4 dusk_alpha : hint_color;
+
+
+
+void vertex() {
+// Output:0
+
+}
+
+void fragment() {
+// Texture:2
+	vec4 tex_frg_2_read = texture(tex_frg_2, UV.xy);
+	vec3 n_out2p0 = tex_frg_2_read.rgb;
+	float n_out2p1 = tex_frg_2_read.a;
+
+// Texture:3
+	vec4 tex_frg_3_read = texture(tex_frg_3, UV.xy);
+	vec3 n_out3p0 = tex_frg_3_read.rgb;
+	float n_out3p1 = tex_frg_3_read.a;
+
+// ScalarUniform:6
+	float n_out6p0 = dusk_weight;
+
+// VectorScalarMix:5
+	vec3 n_out5p0 = mix(n_out2p0, n_out3p0, n_out6p0);
+
+// ColorUniform:8
+	vec3 n_out8p0 = dusk_alpha.rgb;
+	float n_out8p1 = dusk_alpha.a;
+
+// Output:0
+	ALBEDO = n_out5p0;
+	ALPHA = n_out8p1;
+	EMISSION = n_out8p0;
+
+}
+
+void light() {
+// Output:0
+
+}
+"
+graph_offset = Vector2( -279.96, 83.0532 )
+flags/unshaded = true
+nodes/fragment/0/position = Vector2( 960, -140 )
+nodes/fragment/2/node = SubResource( 1 )
+nodes/fragment/2/position = Vector2( -120, -80 )
+nodes/fragment/3/node = SubResource( 2 )
+nodes/fragment/3/position = Vector2( -140, 220 )
+nodes/fragment/5/node = SubResource( 3 )
+nodes/fragment/5/position = Vector2( 480, -60 )
+nodes/fragment/6/node = SubResource( 4 )
+nodes/fragment/6/position = Vector2( 140, 400 )
+nodes/fragment/8/node = SubResource( 5 )
+nodes/fragment/8/position = Vector2( 740, 20 )
+nodes/fragment/connections = PoolIntArray( 8, 1, 0, 1, 5, 0, 0, 0, 8, 0, 0, 5, 2, 0, 5, 0, 3, 0, 5, 1, 6, 0, 5, 2 )
+
+[resource]
+next_pass = ExtResource( 3 )
+shader = SubResource( 6 )
+shader_param/dusk_weight = 0.0
+shader_param/dusk_alpha = Color( 0.972549, 0.972549, 0.972549, 1 )

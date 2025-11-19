@@ -1,0 +1,125 @@
+[gd_scene load_steps=12 format=2]
+
+[ext_resource path="res://data/Assets/audio/music/ambience/No Track.ogg" type="AudioStream" id=1]
+[ext_resource path="res://data/code/music_player/current_track.tscn" type="PackedScene" id=2]
+[ext_resource path="res://data/gamemodes/CTR/ctr_main.gd" type="Script" id=3]
+[ext_resource path="res://data/font/Lexend Exa/LexendExa-Bold.ttf" type="DynamicFontData" id=4]
+[ext_resource path="res://data/Assets/team_badges.png" type="Texture" id=5]
+[ext_resource path="res://data/Assets/fade.png" type="Texture" id=6]
+[ext_resource path="res://data/gamemodes/CTR/music_node.gd" type="Script" id=7]
+[ext_resource path="res://data/system/time_of_day.tscn" type="PackedScene" id=8]
+
+[sub_resource type="DynamicFont" id=1]
+size = 18
+font_data = ExtResource( 4 )
+
+[sub_resource type="DynamicFont" id=2]
+size = 36
+outline_size = 1
+outline_color = Color( 0.00784314, 0.490196, 1, 1 )
+font_data = ExtResource( 4 )
+
+[sub_resource type="StyleBoxFlat" id=3]
+bg_color = Color( 0, 0, 0, 0.45098 )
+
+[node name="ctr_main" type="Spatial" groups=["enemies"]]
+script = ExtResource( 3 )
+
+[node name="time_of_day" parent="." instance=ExtResource( 8 )]
+time_multiplier = 1.0
+
+[node name="player1_container" type="ViewportContainer" parent="."]
+margin_right = 960.0
+margin_bottom = 1080.0
+
+[node name="player2_container" type="ViewportContainer" parent="."]
+margin_left = 961.0
+margin_right = 1920.0
+margin_bottom = 1080.0
+
+[node name="player3_container" type="ViewportContainer" parent="."]
+margin_top = 540.0
+margin_right = 960.0
+margin_bottom = 1080.0
+
+[node name="player4_container" type="ViewportContainer" parent="."]
+margin_left = 960.0
+margin_top = 540.0
+margin_right = 1920.0
+margin_bottom = 1080.0
+
+[node name="music_node" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 1 )
+volume_db = 5.0
+bus = "Music"
+script = ExtResource( 7 )
+
+[node name="CTR_Menu" type="ItemList" parent="."]
+visible = false
+margin_right = 40.0
+margin_bottom = 40.0
+
+[node name="game_mode" parent="." instance=ExtResource( 2 )]
+process_priority = 1
+margin_left = 1538.0
+margin_top = 16.0
+margin_right = 1713.0
+margin_bottom = 36.0
+text = "Game Mode : CTR"
+script = null
+
+[node name="current_track" parent="." instance=ExtResource( 2 )]
+process_priority = 1
+margin_left = 24.0
+margin_top = 1029.0
+margin_right = 142.0
+margin_bottom = 1049.0
+
+[node name="team_badges_node" type="Sprite" parent="."]
+position = Vector2( 959, 115 )
+scale = Vector2( 2, 2 )
+texture = ExtResource( 5 )
+
+[node name="system_score" type="Label" parent="team_badges_node"]
+margin_left = -18.5
+margin_top = 24.5
+margin_right = 21.5
+margin_bottom = 47.5
+custom_fonts/font = SubResource( 1 )
+text = "0"
+align = 1
+
+[node name="digger_score" type="Label" parent="team_badges_node"]
+margin_left = -77.0
+margin_top = -26.5
+margin_right = -37.0
+margin_bottom = -3.5
+custom_fonts/font = SubResource( 1 )
+text = "0"
+align = 1
+
+[node name="pirate_score" type="Label" parent="team_badges_node"]
+margin_left = 40.0
+margin_top = -27.5
+margin_right = 80.0
+margin_bottom = -4.5
+custom_fonts/font = SubResource( 1 )
+text = "0"
+align = 1
+
+[node name="time_limit" type="Label" parent="."]
+margin_left = 866.0
+margin_top = 5.0
+margin_right = 1054.0
+margin_bottom = 50.0
+custom_fonts/font = SubResource( 2 )
+custom_styles/normal = SubResource( 3 )
+text = "10:00"
+align = 1
+
+[node name="fade" type="TextureRect" parent="."]
+margin_right = 40.0
+margin_bottom = 40.0
+texture = ExtResource( 6 )
+
+[node name="player_puppets" type="Spatial" parent="."]

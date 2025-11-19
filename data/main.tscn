@@ -1,0 +1,21 @@
+[gd_scene load_steps=5 format=2]
+
+[ext_resource path="res://data/code/music_player/current_track.tscn" type="PackedScene" id=1]
+[ext_resource path="res://data/Assets/fade.png" type="Texture" id=2]
+[ext_resource path="res://data/main.gd" type="Script" id=3]
+[ext_resource path="res://data/title/main_menu.tscn" type="PackedScene" id=4]
+
+[node name="main" type="Spatial"]
+script = ExtResource( 3 )
+
+[node name="main_menu" parent="." instance=ExtResource( 4 )]
+mouse_filter = 2
+
+[node name="fade_in_out" type="TextureRect" parent="."]
+margin_right = 1920.0
+margin_bottom = 1080.0
+mouse_filter = 2
+texture = ExtResource( 2 )
+
+[node name="current_track" parent="." instance=ExtResource( 1 )]
+visible = true

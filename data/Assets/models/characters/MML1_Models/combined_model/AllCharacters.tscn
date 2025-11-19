@@ -1,0 +1,268 @@
+[gd_scene load_steps=8 format=2]
+
+[ext_resource path="res://data/Assets/models/characters/MML1_Models/combined_model/AllCharacters.glb" type="PackedScene" id=1]
+[ext_resource path="res://data/Assets/models/characters/MML1_Models/combined_model/anim_000_megaman001.tres" type="Animation" id=2]
+[ext_resource path="res://data/Assets/native_resources/font.tres" type="BitmapFont" id=3]
+[ext_resource path="res://data/code/Base_Gameplay/Base_Player/player_state_machine.tres" type="AnimationNodeStateMachine" id=4]
+[ext_resource path="res://data/Assets/message_box.png" type="Texture" id=5]
+[ext_resource path="res://data/Assets/models/maps/Debug/MML2RollMR/MML2RollMR.gd" type="Script" id=6]
+
+[sub_resource type="AnimationNodeStateMachinePlayback" id=1]
+
+[node name="MML1_Characters" instance=ExtResource( 1 )]
+script = ExtResource( 6 )
+
+[node name="roll-arm_up" parent="Tron/Skeleton" index="1"]
+visible = false
+
+[node name="roll-buster" parent="Tron/Skeleton" index="2"]
+visible = false
+
+[node name="roll-chest" parent="Tron/Skeleton" index="3"]
+visible = false
+
+[node name="roll-foot" parent="Tron/Skeleton" index="4"]
+visible = false
+
+[node name="roll-hand_closedl" parent="Tron/Skeleton" index="5"]
+visible = false
+
+[node name="roll-head" parent="Tron/Skeleton" index="6"]
+visible = false
+
+[node name="roll-jet_skatel" parent="Tron/Skeleton" index="7"]
+visible = false
+
+[node name="roll-leg_lol" parent="Tron/Skeleton" index="8"]
+visible = false
+
+[node name="roll-leg_upl" parent="Tron/Skeleton" index="9"]
+visible = false
+
+[node name="roll-lowerarm" parent="Tron/Skeleton" index="10"]
+visible = false
+
+[node name="roll-pelvis" parent="Tron/Skeleton" index="11"]
+visible = false
+
+[node name="roll-s_active_buster" parent="Tron/Skeleton" index="12"]
+visible = false
+
+[node name="roll-s_blade_arm" parent="Tron/Skeleton" index="13"]
+visible = false
+
+[node name="roll-s_drill_arm" parent="Tron/Skeleton" index="14"]
+visible = false
+
+[node name="roll-s_hand" parent="Tron/Skeleton" index="15"]
+visible = false
+
+[node name="roll-s_machine_buster" parent="Tron/Skeleton" index="16"]
+visible = false
+
+[node name="roll-s_powered_buster" parent="Tron/Skeleton" index="17"]
+visible = false
+
+[node name="roll-s_shield_arm" parent="Tron/Skeleton" index="18"]
+visible = false
+
+[node name="roll-s_shining_laser" parent="Tron/Skeleton" index="19"]
+visible = false
+
+[node name="roll-s_spread_buster" parent="Tron/Skeleton" index="20"]
+visible = false
+
+[node name="roll-s_vacuum_arm" parent="Tron/Skeleton" index="21"]
+visible = false
+
+[node name="teisel" parent="Tron/Skeleton" index="22"]
+visible = false
+
+[node name="teisel-book" parent="Tron/Skeleton" index="23"]
+visible = false
+
+[node name="teisel-buster" parent="Tron/Skeleton" index="24"]
+visible = false
+
+[node name="teisel-hand_closedl" parent="Tron/Skeleton" index="25"]
+visible = false
+
+[node name="teisel-hand_closedr" parent="Tron/Skeleton" index="26"]
+visible = false
+
+[node name="teisel-hand_openl" parent="Tron/Skeleton" index="27"]
+visible = false
+
+[node name="teisel-hand_openr" parent="Tron/Skeleton" index="28"]
+visible = false
+
+[node name="teisel-jet_skatel" parent="Tron/Skeleton" index="29"]
+visible = false
+
+[node name="teisel-lowerarm" parent="Tron/Skeleton" index="30"]
+visible = false
+
+[node name="teisel-mic" parent="Tron/Skeleton" index="31"]
+visible = false
+
+[node name="teisel-s_active_buster" parent="Tron/Skeleton" index="32"]
+visible = false
+
+[node name="teisel-s_blade_arm" parent="Tron/Skeleton" index="33"]
+visible = false
+
+[node name="teisel-s_drill_arm" parent="Tron/Skeleton" index="34"]
+visible = false
+
+[node name="teisel-s_hand" parent="Tron/Skeleton" index="35"]
+visible = false
+
+[node name="teisel-s_machine_buster" parent="Tron/Skeleton" index="36"]
+visible = false
+
+[node name="teisel-s_powered_buster" parent="Tron/Skeleton" index="37"]
+visible = false
+
+[node name="teisel-s_shield_arm" parent="Tron/Skeleton" index="38"]
+visible = false
+
+[node name="teisel-s_shining_laser" parent="Tron/Skeleton" index="39"]
+visible = false
+
+[node name="teisel-s_spread_buster" parent="Tron/Skeleton" index="40"]
+visible = false
+
+[node name="teisel-s_vacuum_arm" parent="Tron/Skeleton" index="41"]
+visible = false
+
+[node name="teisel-tv_remote" parent="Tron/Skeleton" index="42"]
+visible = false
+
+[node name="teisel001" parent="Tron/Skeleton" index="43"]
+visible = false
+
+[node name="tron-arm_lol" parent="Tron/Skeleton" index="44"]
+visible = false
+
+[node name="tron-arm_lor" parent="Tron/Skeleton" index="45"]
+visible = false
+
+[node name="tron-arm_upl" parent="Tron/Skeleton" index="46"]
+visible = false
+
+[node name="tron-buster" parent="Tron/Skeleton" index="47"]
+visible = false
+
+[node name="tron-chest" parent="Tron/Skeleton" index="48"]
+visible = false
+
+[node name="tron-foorl" parent="Tron/Skeleton" index="49"]
+visible = false
+
+[node name="tron-hand_closedl" parent="Tron/Skeleton" index="50"]
+visible = false
+
+[node name="tron-hand_closedr" parent="Tron/Skeleton" index="51"]
+visible = false
+
+[node name="tron-hand_openl" parent="Tron/Skeleton" index="52"]
+visible = false
+
+[node name="tron-hand_openr" parent="Tron/Skeleton" index="53"]
+visible = false
+
+[node name="tron-hand_point" parent="Tron/Skeleton" index="54"]
+visible = false
+
+[node name="tron-jet_skatel" parent="Tron/Skeleton" index="55"]
+visible = false
+
+[node name="tron-leg_lol" parent="Tron/Skeleton" index="56"]
+visible = false
+
+[node name="tron-leg_upl" parent="Tron/Skeleton" index="57"]
+visible = false
+
+[node name="tron-mouth" parent="Tron/Skeleton" index="58"]
+visible = false
+
+[node name="tron-s_active_buster" parent="Tron/Skeleton" index="59"]
+visible = false
+
+[node name="tron-s_blade_arm" parent="Tron/Skeleton" index="60"]
+visible = false
+
+[node name="tron-s_drill_arm" parent="Tron/Skeleton" index="61"]
+visible = false
+
+[node name="tron-s_hand" parent="Tron/Skeleton" index="62"]
+visible = false
+
+[node name="tron-s_machine_buster" parent="Tron/Skeleton" index="63"]
+visible = false
+
+[node name="tron-s_powered_buster" parent="Tron/Skeleton" index="64"]
+visible = false
+
+[node name="tron-s_shield_arm" parent="Tron/Skeleton" index="65"]
+visible = false
+
+[node name="tron-s_shining_laser" parent="Tron/Skeleton" index="66"]
+visible = false
+
+[node name="tron-s_spread_buster" parent="Tron/Skeleton" index="67"]
+visible = false
+
+[node name="tron-s_vacuum_arm" parent="Tron/Skeleton" index="68"]
+visible = false
+
+[node name="tron-waist" parent="Tron/Skeleton" index="69"]
+visible = false
+
+[node name="AnimationPlayer" parent="." index="1"]
+anims/anim_000 = ExtResource( 2 )
+
+[node name="animation_data" type="Control" parent="." index="2"]
+margin_left = -18.0
+margin_top = 15.0
+margin_right = 981.0
+margin_bottom = 589.0
+
+[node name="parameters" type="RichTextLabel" parent="animation_data" index="0"]
+margin_left = 22.0
+margin_top = 10.0
+margin_right = 239.0
+margin_bottom = 568.0
+custom_fonts/normal_font = ExtResource( 3 )
+tab_size = 8
+scroll_active = false
+
+[node name="TextureRect" type="TextureRect" parent="animation_data/parameters" index="1"]
+modulate = Color( 0, 0, 0, 1 )
+show_behind_parent = true
+margin_left = -7.0
+margin_top = -14.0
+margin_right = 227.0
+margin_bottom = 237.0
+texture = ExtResource( 5 )
+expand = true
+stretch_mode = 1
+
+[node name="AnimationTree" type="AnimationTree" parent="." index="3"]
+tree_root = ExtResource( 4 )
+anim_player = NodePath("../AnimationPlayer")
+active = true
+parameters/playback = SubResource( 1 )
+parameters/conditions/back_hit = false
+parameters/conditions/fw_jumping = false
+parameters/conditions/ground_hit = false
+parameters/conditions/head_hit = false
+parameters/conditions/hit = false
+parameters/conditions/idle = true
+parameters/conditions/jumping = false
+parameters/conditions/knockback = false
+parameters/conditions/on_floor = false
+parameters/conditions/recover = false
+parameters/conditions/running = false
+parameters/conditions/shooting = false
+parameters/conditions/start = false

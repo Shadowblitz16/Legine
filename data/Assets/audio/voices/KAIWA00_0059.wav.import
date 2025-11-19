@@ -1,0 +1,23 @@
+[remap]
+
+importer="wav"
+type="AudioStreamSample"
+path="res://.import/KAIWA00_0059.wav-a854e52cdb001a5ee30aee79eb8f5102.sample"
+
+[deps]
+
+source_file="res://data/Assets/audio/voices/KAIWA00_0059.wav"
+dest_files=[ "res://.import/KAIWA00_0059.wav-a854e52cdb001a5ee30aee79eb8f5102.sample" ]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=0

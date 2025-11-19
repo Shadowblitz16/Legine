@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/35 Lakeside Town.ogg-b122b82047b665348115b68951d96deb.oggstr"
+
+[deps]
+
+source_file="res://data/Assets/audio/music/35 Lakeside Town.ogg"
+dest_files=[ "res://.import/35 Lakeside Town.ogg-b122b82047b665348115b68951d96deb.oggstr" ]
+
+[params]
+
+loop=false
+loop_offset=0

@@ -1,0 +1,5 @@
+[gd_scene format=2]
+
+[node name="sfx_node" type="AudioStreamPlayer3D"]
+unit_db = 16.0
+max_distance = 250.0

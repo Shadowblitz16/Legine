@@ -1,0 +1,57 @@
+[gd_scene load_steps=9 format=2]
+
+[ext_resource path="res://data/Assets/splash_mine_icon.png" type="Texture" id=1]
+[ext_resource path="res://data/code/unsorted_code/Weapon_Change_Station.gd" type="Script" id=2]
+[ext_resource path="res://data/Assets/shield_arm_icon.png" type="Texture" id=3]
+[ext_resource path="res://data/Assets/audio/sfx/unsorted/sfx-getzenny1.wav" type="AudioStream" id=4]
+
+[sub_resource type="SphereMesh" id=1]
+height = 0.1
+
+[sub_resource type="SpatialMaterial" id=2]
+flags_transparent = true
+albedo_color = Color( 0, 1, 1, 0.219608 )
+
+[sub_resource type="CylinderShape" id=3]
+height = 0.5
+
+[sub_resource type="SpriteFrames" id=4]
+animations = [ {
+"frames": [ ExtResource( 3 ) ],
+"loop": true,
+"name": "shield_arm",
+"speed": 5.0
+}, {
+"frames": [ ExtResource( 1 ) ],
+"loop": true,
+"name": "splash_mine",
+"speed": 5.0
+} ]
+
+[node name="Weapon_Change_Station" type="Spatial"]
+script = ExtResource( 2 )
+
+[node name="floor_mesh" type="MeshInstance" parent="."]
+mesh = SubResource( 1 )
+material/0 = SubResource( 2 )
+
+[node name="change_wpn_zone" type="Area" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0066005, 0 )
+collision_layer = 8
+collision_mask = 8192
+
+[node name="CollisionShape" type="CollisionShape" parent="change_wpn_zone"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.24951, 0 )
+shape = SubResource( 3 )
+
+[node name="weapon_icons_spr" type="AnimatedSprite3D" parent="."]
+transform = Transform( 1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 0, 2.07124, 0 )
+billboard = 2
+frames = SubResource( 4 )
+animation = "shield_arm"
+
+[node name="success_sfx" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 4 )
+
+[connection signal="body_entered" from="change_wpn_zone" to="." method="_on_change_wpn_zone_body_entered"]
+[connection signal="body_exited" from="change_wpn_zone" to="." method="_on_change_wpn_zone_body_exited"]

@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/31 Nino- Battle Theme.ogg-27d047935b4857c635fd3c0e661df566.oggstr"
+
+[deps]
+
+source_file="res://data/Assets/audio/music/31 Nino- Battle Theme.ogg"
+dest_files=[ "res://.import/31 Nino- Battle Theme.ogg-27d047935b4857c635fd3c0e661df566.oggstr" ]
+
+[params]
+
+loop=false
+loop_offset=0

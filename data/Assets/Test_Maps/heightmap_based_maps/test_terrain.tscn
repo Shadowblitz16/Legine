@@ -1,0 +1,46 @@
+[gd_scene load_steps=9 format=2]
+
+[ext_resource path="res://addons/zylann.hterrain/hterrain.gd" type="Script" id=1]
+[ext_resource path="res://addons/zylann.hterrain/hterrain_texture_set.gd" type="Script" id=2]
+[ext_resource path="res://data/terrain/data.hterrain" type="Resource" id=3]
+[ext_resource path="res://data/Assets/CH_G1.PNG" type="Texture" id=4]
+[ext_resource path="res://data/Assets/CAL_G2.PNG" type="Texture" id=5]
+[ext_resource path="res://data/system/spawn_node.tscn" type="PackedScene" id=6]
+[ext_resource path="res://data/scripts/slope_angle_trigger.tscn" type="PackedScene" id=7]
+
+[sub_resource type="Resource" id=1]
+script = ExtResource( 2 )
+mode = 0
+textures = [ [ ExtResource( 5 ), ExtResource( 4 ) ], [ null, null ] ]
+
+[node name="test_terrain" type="Spatial"]
+
+[node name="terrain_spatial" type="Spatial" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.89833, 0 )
+
+[node name="HTerrain" type="Spatial" parent="terrain_spatial"]
+script = ExtResource( 1 )
+lod_scale = 2.0
+map_scale = Vector3( 0.25, 0.25, 0.25 )
+_terrain_data = ExtResource( 3 )
+chunk_size = 32
+collision_enabled = true
+collision_layer = 1
+collision_mask = 1
+shader_type = "Classic4Lite"
+custom_shader = null
+custom_globalmap_shader = null
+texture_set = SubResource( 1 )
+render_layers = 1
+cast_shadow = 1
+shader_params/u_ground_uv_scale = 20
+shader_params/u_depth_blending = true
+shader_params/u_triplanar = false
+shader_params/u_tile_reduction = Plane( 0, 0, 0, 0 )
+
+[node name="spawn_node" parent="." instance=ExtResource( 6 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 11.2738, 14.9128, 75.2402 )
+
+[node name="slope_angle_trigger" parent="." instance=ExtResource( 7 )]
+transform = Transform( 34, 0, 0, 0, 34, 0, 0, 0, 34, 66.6695, 13.3042, 62.2344 )
+allowed_slope_angle = 180

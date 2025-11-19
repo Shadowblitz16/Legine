@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/56 Saul Kada- Teisel Battle.ogg-a2cb038cfd84431911e6835ad1b27ead.oggstr"
+
+[deps]
+
+source_file="res://data/Assets/audio/music/56 Saul Kada- Teisel Battle.ogg"
+dest_files=[ "res://.import/56 Saul Kada- Teisel Battle.ogg-a2cb038cfd84431911e6835ad1b27ead.oggstr" ]
+
+[params]
+
+loop=false
+loop_offset=0

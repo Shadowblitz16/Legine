@@ -1,0 +1,23 @@
+[remap]
+
+importer="wav"
+type="AudioStreamSample"
+path="res://.import/too_late_voice.wav-52815893b269e704de2cd855b56d470b.sample"
+
+[deps]
+
+source_file="res://data/Assets/audio/voices/glyde/too_late_voice.wav"
+dest_files=[ "res://.import/too_late_voice.wav-52815893b269e704de2cd855b56d470b.sample" ]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=0

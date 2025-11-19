@@ -1,0 +1,8 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://data/Assets/native_resources/default_lighting.tres" type="Environment" id=1]
+[ext_resource path="res://data/code/unsorted_code/lighting.gd" type="Script" id=2]
+
+[node name="lighting" type="WorldEnvironment"]
+environment = ExtResource( 1 )
+script = ExtResource( 2 )

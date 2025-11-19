@@ -1,0 +1,40 @@
+[gd_scene load_steps=5 format=2]
+
+[ext_resource path="res://data/code/unsorted_code/lake_boss_intro.gd" type="Script" id=1]
+[ext_resource path="res://data/Assets/models/characters/MML2_Models/sfx/knockdown_sfx.wav" type="AudioStream" id=2]
+[ext_resource path="res://data/Assets/MML1/bosses/lake_boss_intro_fixed.tscn" type="PackedScene" id=3]
+
+[sub_resource type="CapsuleShape" id=6]
+radius = 1.43592
+height = 1.49493
+
+[node name="lake_boss_intro" type="KinematicBody"]
+transform = Transform( -1.62921e-07, 0, 1, 0, 1, 0, -1, 0, -1.62921e-07, 0, 2.68695, 0 )
+script = ExtResource( 1 )
+explode_size = 78
+explosion_speed = 64
+
+[node name="CollisionShape" type="CollisionShape" parent="."]
+transform = Transform( 1, 0, 0, 0, -1.62921e-07, -1, 0, 1, -1.62921e-07, 0, -0.0753419, 0 )
+shape = SubResource( 6 )
+
+[node name="SFX" type="Spatial" parent="."]
+
+[node name="landing_impact_sfx" type="AudioStreamPlayer3D" parent="SFX"]
+stream = ExtResource( 2 )
+unit_db = 80.0
+max_db = 0.0
+pitch_scale = 0.65
+max_distance = 250.0
+
+[node name="destroy_houses" type="RayCast" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.44904e-08, -2.22482, 0.150321 )
+enabled = true
+cast_to = Vector3( 0, -8, 0 )
+collision_mask = 262144
+
+[node name="lake_boss_intro_fixed" parent="." instance=ExtResource( 3 )]
+
+[connection signal="animation_finished" from="lake_boss_intro_fixed/AnimationPlayer" to="." method="_on_AnimationPlayer_animation_finished"]
+
+[editable path="lake_boss_intro_fixed"]

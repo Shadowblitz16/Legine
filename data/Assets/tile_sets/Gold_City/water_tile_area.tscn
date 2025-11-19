@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=2]
+
+[sub_resource type="BoxShape" id=1]
+extents = Vector3( 1.55, 50, 1.55 )
+
+[node name="water_tile_area" type="Area"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -4.262, 0 )
+collision_layer = 4194304
+collision_mask = 4194304
+input_ray_pickable = false
+
+[node name="water_collider" type="CollisionShape" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -46.3139, 0 )
+shape = SubResource( 1 )

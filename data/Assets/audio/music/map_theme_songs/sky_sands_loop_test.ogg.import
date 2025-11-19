@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/sky_sands_loop_test.ogg-28140e45e7a4be8690e4c78eafc3b689.oggstr"
+
+[deps]
+
+source_file="res://data/Assets/audio/music/map_theme_songs/sky_sands_loop_test.ogg"
+dest_files=[ "res://.import/sky_sands_loop_test.ogg-28140e45e7a4be8690e4c78eafc3b689.oggstr" ]
+
+[params]
+
+loop=true
+loop_offset=0

@@ -1,0 +1,23 @@
+[remap]
+
+importer="wav"
+type="AudioStreamSample"
+path="res://.import/sharu_jump.wav-2236025a2c48424a0373e267308941bb.sample"
+
+[deps]
+
+source_file="res://data/Assets/audio/sfx/unsorted/sharu_jump.wav"
+dest_files=[ "res://.import/sharu_jump.wav-2236025a2c48424a0373e267308941bb.sample" ]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=0

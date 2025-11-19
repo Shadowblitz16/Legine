@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/25 Manda- Cavern.ogg-ad16a30a0e02cbda618e321581ece796.oggstr"
+
+[deps]
+
+source_file="res://data/Assets/audio/music/creepy_music/25 Manda- Cavern.ogg"
+dest_files=[ "res://.import/25 Manda- Cavern.ogg-ad16a30a0e02cbda618e321581ece796.oggstr" ]
+
+[params]
+
+loop=false
+loop_offset=0

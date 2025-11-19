@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/birds.ogg-ac5e37438ccc7f744418b940e6639ec6.oggstr"
+
+[deps]
+
+source_file="res://data/Assets/audio/music/ambience/birds.ogg"
+dest_files=[ "res://.import/birds.ogg-ac5e37438ccc7f744418b940e6639ec6.oggstr" ]
+
+[params]
+
+loop=false
+loop_offset=0

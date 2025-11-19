@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/Shooting Star V3.ogg-ec21c372daba04885584de2cc964fe37.oggstr"
+
+[deps]
+
+source_file="res://data/Assets/audio/music/vocal_tracks/Shooting Star V3.ogg"
+dest_files=[ "res://.import/Shooting Star V3.ogg-ec21c372daba04885584de2cc964fe37.oggstr" ]
+
+[params]
+
+loop=false
+loop_offset=0

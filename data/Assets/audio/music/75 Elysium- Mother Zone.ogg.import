@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/75 Elysium- Mother Zone.ogg-15f5cefaeb79e743e35cce17e25393b6.oggstr"
+
+[deps]
+
+source_file="res://data/Assets/audio/music/75 Elysium- Mother Zone.ogg"
+dest_files=[ "res://.import/75 Elysium- Mother Zone.ogg-15f5cefaeb79e743e35cce17e25393b6.oggstr" ]
+
+[params]
+
+loop=false
+loop_offset=0

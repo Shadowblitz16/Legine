@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/no_hope_loop.ogg-cd83115b54059376ca1a905bfa1ce9cc.oggstr"
+
+[deps]
+
+source_file="res://data/Assets/audio/music/no_hope_loop.ogg"
+dest_files=[ "res://.import/no_hope_loop.ogg-cd83115b54059376ca1a905bfa1ce9cc.oggstr" ]
+
+[params]
+
+loop=false
+loop_offset=0

@@ -1,0 +1,26 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://data/Assets/native_resources/font_bold.tres" type="DynamicFont" id=1]
+[ext_resource path="res://data/scripts/warning.gd" type="Script" id=2]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource( 2 )
+
+[node name="Label" type="Label" parent="."]
+margin_left = 62.0
+margin_top = 24.0
+margin_right = 534.0
+margin_bottom = 298.0
+custom_fonts/font = ExtResource( 1 )
+text = "By choosing accept you agree that use of this software is at your own risk, the legine team cannot  and will not test every hardware configuration exists.
+
+By choosing accept you also agree the legine team is not responsible for any damages that may occur to your hardware.
+
+The Legine Team is not associated with Capcom in any way this is a non-profit fan project made just for fun.
+
+Enter : accept
+Esc : reject"
+autowrap = true
+__meta__ = {
+"_edit_use_anchors_": false
+}

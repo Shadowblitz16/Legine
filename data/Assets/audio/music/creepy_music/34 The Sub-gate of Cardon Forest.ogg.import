@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/34 The Sub-gate of Cardon Forest.ogg-0afce188c5814c84d382136a3660512d.oggstr"
+
+[deps]
+
+source_file="res://data/Assets/audio/music/creepy_music/34 The Sub-gate of Cardon Forest.ogg"
+dest_files=[ "res://.import/34 The Sub-gate of Cardon Forest.ogg-0afce188c5814c84d382136a3660512d.oggstr" ]
+
+[params]
+
+loop=false
+loop_offset=0

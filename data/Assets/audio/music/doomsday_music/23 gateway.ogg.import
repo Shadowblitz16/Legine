@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/23 gateway.ogg-98c5e5aaecbac99bc8c14f2ba3d50cd2.oggstr"
+
+[deps]
+
+source_file="res://data/Assets/audio/music/doomsday_music/23 gateway.ogg"
+dest_files=[ "res://.import/23 gateway.ogg-98c5e5aaecbac99bc8c14f2ba3d50cd2.oggstr" ]
+
+[params]
+
+loop=false
+loop_offset=0

@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://data/Assets/native_resources/Gold_City_lib.tres" type="MeshLibrary" id=1]
+[ext_resource path="res://data/Assets/native_resources/Nakkai_Desert_Lib.tres" type="MeshLibrary" id=2]
+
+[node name="CTR_Test1" type="Spatial"]
+
+[node name="Nakkai" type="GridMap" parent="."]
+mesh_library = ExtResource( 2 )
+__meta__ = {
+"_editor_clip_": 0
+}
+
+[node name="Gold_City" type="GridMap" parent="."]
+mesh_library = ExtResource( 1 )
+__meta__ = {
+"_editor_clip_": 0
+}

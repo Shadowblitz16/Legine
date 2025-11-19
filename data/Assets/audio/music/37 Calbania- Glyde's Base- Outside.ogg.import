@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/37 Calbania- Glyde's Base- Outside.ogg-8c5aa93782c402262ebed194638f901c.oggstr"
+
+[deps]
+
+source_file="res://data/Assets/audio/music/37 Calbania- Glyde's Base- Outside.ogg"
+dest_files=[ "res://.import/37 Calbania- Glyde's Base- Outside.ogg-8c5aa93782c402262ebed194638f901c.oggstr" ]
+
+[params]
+
+loop=false
+loop_offset=0

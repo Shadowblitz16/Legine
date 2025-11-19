@@ -1,0 +1,62 @@
+[gd_scene load_steps=4 format=2]
+
+[sub_resource type="SphereMesh" id=1]
+radius = 0.3
+height = 0.01
+radial_segments = 32
+
+[sub_resource type="SpatialMaterial" id=2]
+flags_transparent = true
+albedo_color = Color( 0, 0, 0, 0.576471 )
+uv1_scale = Vector3( 0.25, 1, 1 )
+uv1_offset = Vector3( 0.5, 0, 0 )
+
+[sub_resource type="GDScript" id=3]
+script/source = "extends MeshInstance
+var entity
+var shadow_location = Vector3()
+var entity_location = Vector3()
+var previous_y = 0
+var model = get_parent()
+# Declare member variables here. Examples:
+# var a = 2
+# var b = \"text\"
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready():
+	model = get_parent()
+	entity = get_parent()
+	set_as_toplevel(true)
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _physics_process(delta):
+#	print(\"parent is on floor : \"+str(entity.is_on_floor()))
+		
+	
+	if not model == null:
+		if not entity.is_on_floor():
+			set_translation(Vector3(entity_location.x,previous_y,entity_location.z))
+			set_visible(false)
+		
+		if entity.is_on_floor():
+			entity_location = entity.get_global_transform().origin
+			set_rotation_degrees(model._model.get_rotation_degrees())
+			
+			set_visible(true)
+			previous_y = entity_location.y
+			set_translation(Vector3(entity_location.x,entity_location.y+0.025,entity_location.z))
+	
+	pass
+"
+
+[node name="shadow" type="MeshInstance"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.00510782, 0 )
+cast_shadow = 0
+extra_cull_margin = 0.2
+use_in_baked_light = true
+mesh = SubResource( 1 )
+material/0 = SubResource( 2 )
+script = SubResource( 3 )

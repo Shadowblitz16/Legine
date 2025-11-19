@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/48 Nino- Ruins Mandomantal Room.ogg-6be68c9890b35291fc9b3ea4e00da039.oggstr"
+
+[deps]
+
+source_file="res://data/Assets/audio/music/creepy_music/48 Nino- Ruins Mandomantal Room.ogg"
+dest_files=[ "res://.import/48 Nino- Ruins Mandomantal Room.ogg-6be68c9890b35291fc9b3ea4e00da039.oggstr" ]
+
+[params]
+
+loop=false
+loop_offset=0

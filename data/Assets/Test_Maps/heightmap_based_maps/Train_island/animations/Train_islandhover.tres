@@ -1,0 +1,14 @@
+[gd_resource type="Animation" format=2]
+
+[resource]
+resource_name = "hover"
+length = 6.0
+loop = true
+step = 0.01
+tracks/0/type = "transform"
+tracks/0/path = NodePath(".")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = PoolRealArray( 0.01, 1, 0, 1.25, 0, 0, 0, 0, 1, 1.25, 1, 1.25, 1, 1, 0, 1.5, 0, 0, 0, 0, 1, 1.25, 3, 1.25, 2, 1, 0, 1.68, 0, 0, 0, 0, 1, 1.26, 2, 1.26, 3, 1, 0, 1.5, 0, 0, 0, 0, 1, 1.27, 1.25, 1.27, 4, 1, 0, 1.25, 0, 0, 0, 0, 1, 1.27, 1.25, 1.27, 5, 1, 0, 1.5, 0, 0, 0, 0, 1, 1.26, 1.25, 1.26 )

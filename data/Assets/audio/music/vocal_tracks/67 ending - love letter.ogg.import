@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/67 ending - love letter.ogg-90d135f65b2a4dc25767e7cb2d47062c.oggstr"
+
+[deps]
+
+source_file="res://data/Assets/audio/music/vocal_tracks/67 ending - love letter.ogg"
+dest_files=[ "res://.import/67 ending - love letter.ogg-90d135f65b2a4dc25767e7cb2d47062c.oggstr" ]
+
+[params]
+
+loop=false
+loop_offset=0

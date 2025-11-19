@@ -1,0 +1,17 @@
+[gd_scene load_steps=2 format=2]
+
+[ext_resource path="res://data/Assets/tile_sets/Yass_Plains/yass_plains_mesh_library.tres" type="MeshLibrary" id=1]
+
+[node name="Yass_Tiles_Test" type="Spatial"]
+
+[node name="GridMap" type="GridMap" parent="."]
+transform = Transform( 2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0 )
+mesh_library = ExtResource( 1 )
+cell_size = Vector3( 1.6, 1.6, 1.6 )
+cell_octant_size = 16
+data = {
+"cells": PoolIntArray( 65522, 8, 0, 65526, 8, 1441792, 65522, 12, 1048576, 65526, 12, 655360 )
+}
+__meta__ = {
+"_editor_clip_": 0
+}
